@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/fallcorp-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for fallcorp · ◊ FallCorp · the bundled sovereign SMB stack · 17 organs in one shell · shared contacts · Konomi SSO · MIT · prime 1327",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallcorp-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
